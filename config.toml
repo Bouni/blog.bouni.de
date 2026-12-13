@@ -17,6 +17,7 @@ publishDir = "/opt/docker/webserver/www/blog.bouni.de/"
   remark42SiteID = "blog"
   remark42Url = "https://comments.bouni.de"
   highlightWrap = false
+  defaultTheme = "dark"
 
 
 
